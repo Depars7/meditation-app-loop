@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Writes one wallet's Yelp review of its owner's spending to entry.txt."""
+"""Writes one wallet's Yelp review of its owner's spending to entry.txt.
+
+The wallet has watched the same subscription ritual every month:
+open the app to cancel, flinch at the price, and call that mindfulness.
+"""
 import os
 
 LINE = (
